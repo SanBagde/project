@@ -1,0 +1,67 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "DDLJ",
+      "director": "Yashraj Films",
+      "year": 2002,
+      "rating": 9.6
+    },
+    {
+      "id": "3",
+      "title": "Saiyara",
+      "director": "khan",
+      "year": 2025,
+      "rating": 8.5
+    },
+    {
+      "id": "4",
+      "title": "Bahubali",
+      "director": "andres",
+      "year": 2018,
+      "rating": 9.8
+    },
+    {
+      "id": "5",
+      "title": "Danger",
+      "director": "SKF",
+      "year": 2015,
+      "rating": 6.4
+    },
+    {
+      "id": "6",
+      "title": "Jouramy",
+      "director": "Christopher Nolan",
+      "year": 2013,
+      "rating": 7.6
+    },
+    {
+      "id": "7",
+      "title": "Ready",
+      "director": "Prabhudeva",
+      "year": 2029,
+      "rating": 8.6
+    },
+    {
+      "id": "8",
+      "title": "Sanju",
+      "director": "Baba",
+      "year": 2029,
+      "rating": 9.6
+    },
+    {
+      "id": "9",
+      "title": "Sitare zami par",
+      "director": "Akf",
+      "year": 2024,
+      "rating": 8.6
+    },
+    {
+      "id": "619f",
+      "title": "fukreyy",
+      "director": "bunny",
+      "rating": 8,
+      "year": 2014
+    }
+  ]
+}

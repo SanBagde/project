@@ -1,0 +1,53 @@
+h2{
+    margin: auto;
+    text-align: center;
+
+}
+#form{
+    border: 1px solid black;
+    height: 400px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    gap: 20px;
+    background-color: antiquewhite;
+    margin-top: 40px;
+}
+
+#submit{
+    padding: 8px;
+    width: 80px;
+    margin: auto;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+
+}
+
+#buttons{
+    width: 400px;
+    margin: auto;
+    padding: 40px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+
+#buttons > button{
+     padding: 8px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+
+}
+
+#buttons > button >a{
+    text-decoration: none;
+    color: white;
+}
+#moviename{
+    margin-top: 40px;
+}
